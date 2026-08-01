@@ -1,23 +1,23 @@
 import { useRef } from 'react'
 import { motion } from 'framer-motion'
 import Reveal from './Reveal'
-import aurora from '../../public/assets/aurora.png'
-import kinetic from '../../public/assets/kinetic.png'
-import orbit from '../../public/assets/orbit.png'
-import glass from '../../public/assets/glass.png'
-import data from '../../public/assets/data.png'
-import brand from '../../public/assets/brand.png'
+// import aurora from '../../public/assets/aurora.png'
+// import kinetic from '../../public/assets/kinetic.png'
+// import orbit from '../../public/assets/orbit.png'
+// import glass from '../../public/assets/glass.png'
+// import data from '../../public/assets/data.png'
+// import brand from '../../public/assets/brand.png'
 
 // عکس محصول را داخل پوشه public/images بگذارید و مسیرش را اینجا وارد کنید،
 // مثلاً: image: '/images/aurora-retail.jpg'
 // اگر image خالی بماند، همان گرادیان رنگی جایگزین نمایش داده می‌شود.
 const projects = [
-  { title: 'Aurora Retail', tag: 'تجربه فروشگاهی', hue: 'from-violet/30 to-transparent', image: aurora},
-  { title: 'Kinetic Dashboard', tag: 'داشبورد داده', hue: 'from-ember/25 to-transparent', image: kinetic },
-  { title: 'Orbit Launch', tag: 'صفحه محصول', hue: 'from-violet/25 to-transparent', image: orbit },
-  { title: 'Glass Gallery', tag: 'گالری هنری', hue: 'from-ember/20 to-transparent', image: glass },
-  { title: 'Pulse Analytics', tag: 'تحلیل داده زنده', hue: 'from-violet/20 to-transparent', image: data },
-  { title: 'Nova Identity', tag: 'برندینگ دیجیتال', hue: 'from-ember/30 to-transparent', image: brand },
+  { title: 'Aurora Retail', tag: 'تجربه فروشگاهی', hue: 'from-violet/30 to-transparent', image: '../../public/assets/aurora.png'},
+  { title: 'Kinetic Dashboard', tag: 'داشبورد داده', hue: 'from-ember/25 to-transparent', image: '../../public/assets/kinetic.png'},
+  { title: 'Orbit Launch', tag: 'صفحه محصول', hue: 'from-violet/25 to-transparent', image:'../../public/assets/orbit.png'},
+  { title: 'Glass Gallery', tag: 'گالری هنری', hue: 'from-ember/20 to-transparent', image: '../../public/assets/glass.png' },
+  { title: 'Pulse Analytics', tag: 'تحلیل داده زنده', hue: 'from-violet/20 to-transparent', image: '../../public/assets/data.png'},
+  { title: 'Nova Identity', tag: 'برندینگ دیجیتال', hue: 'from-ember/30 to-transparent', image:'../../public/assets/brand.png' },
 ]
 
 function TiltCard({ project, index }) {
