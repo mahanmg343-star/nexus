@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 // مثلاً اگر ریپازیتوری‌تان nexus3d است: base: '/nexus3d/'
 export default defineConfig({
   plugins: [react()],
- base: '/Nexus/',
+ base: '/nexus/',
 })
